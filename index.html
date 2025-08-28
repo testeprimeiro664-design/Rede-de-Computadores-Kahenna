@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redes de Computadores: O Guia Definitivo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1 class="logo">Net<span class="logo-accent">Work</span></h1>
+            <nav>
+                <ul>
+                    <li><a href="#introducao">Introdução</a></li>
+                    <li><a href="#componentes">Componentes</a></li>
+                    <li><a href="#topologia">Topologia</a></li>
+                    <li><a href="#protocolos">Protocolos</a></li>
+                    <li><a href="#seguranca">Segurança</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h2>Desvendando o Mundo das Redes</h2>
+                    <p>Um mergulho completo nos princípios, arquiteturas e tecnologias que conectam o nosso mundo digital.</p>
+                    <a href="#introducao" class="btn-cta">Saiba Mais</a>
+                </div>
+            </div>
+        </section>
+        <div class="img">
+<img src="h1.jpg" alt="10">
+        </div>
+        <section id="introducao">
+            <div class="container">
+                <h2><i class="fas fa-network-wired icon-heading"></i> O que são Redes de Computadores?</h2>
+                <p>Uma rede de computadores é um sistema de interconexão que permite a troca de dados e o compartilhamento de recursos entre dois ou mais dispositivos. Essencial para a sociedade moderna, ela é a infraestrutura por trás da internet, das intranets corporativas e de sistemas de comunicação em tempo real.</p>
+                <p>O seu funcionamento se baseia em uma série de regras (protocolos) que garantem que a comunicação seja eficiente e segura, independentemente do tipo de meio físico utilizado.</p>
+            </div>
+        </section>
+
+        <section id="componentes" class="bg-gray">
+            <div class="container">
+                <h2><i class="fas fa-microchip icon-heading"></i> Componentes Essenciais</h2>
+                <div class="componentes-grid">
+                    <div class="card">
+                        <i class="fas fa-server icon-card"></i>
+                        <h3>Servidores</h3>
+                        <p>Máquinas potentes que fornecem serviços e recursos, como hospedagem de sites e armazenamento de dados, para os clientes na rede.</p>
+                    </div>
+                    <div class="card">
+                        <i class="fas fa-laptop-code icon-card"></i>
+                        <h3>Clientes</h3>
+                        <p>Dispositivos (como PCs, smartphones e tablets) que acessam os recursos e serviços disponibilizados pelos servidores.</p>
+                    </div>
+                    <div class="card">
+                        <i class="fas fa-ethernet icon-card"></i>
+                        <h3>Meios de Transmissão</h3>
+                        <p>Os canais pelos quais os dados viajam. Podem ser cabos de cobre, fibra óptica, ou ondas de rádio (para redes sem fio).</p>
+                    </div>
+                    <div class="card">
+                        <i class="fas fa-router icon-card"></i>
+                        <h3>Dispositivos de Conexão</h3>
+                        <p>Equipamentos como **roteadores**, **switches** e **hubs** que gerenciam e direcionam o fluxo de dados na rede.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="topologia">
+            <div class="container">
+                <h2><i class="fas fa-sitemap icon-heading"></i> Topologia de Rede</h2>
+                <p>A topologia define a arquitetura física e lógica de uma rede. Conheça os tipos mais comuns:</p>
+                <div class="cards-container">
+                    <div class="card card-topologia">
+                        <h3><i class="fas fa-star icon-card"></i> Estrela</h3>
+                        <p>Todos os nós se conectam a um ponto central. Fácil de gerenciar e de identificar falhas.</p>
+                    </div>
+                    <div class="card card-topologia">
+                        <h3><i class="fas fa-circle-notch icon-card"></i> Anel</h3>
+                        <p>Cada nó se conecta ao seu vizinho, formando um círculo. O fluxo de dados é unidirecional.</p>
+                    </div>
+                    <div class="card card-topologia">
+                        <h3><i class="fas fa-ellipsis-h icon-card"></i> Barramento</h3>
+                        <p>Todos os nós compartilham um único cabo principal. Simples e de baixo custo, mas a falha no cabo afeta toda a rede.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="protocolos" class="bg-gray">
+            <div class="container">
+                <h2><i class="fas fa-file-contract icon-heading"></i> Protocolos de Rede</h2>
+                <p>Protocolos são as regras que permitem a comunicação. Sem eles, a troca de informações seria caótica.</p>
+                <ul class="lista-protocolos">
+                    <li>
+                        <i class="fas fa-handshake icon-list"></i>
+                        <strong>TCP/IP:</strong> A espinha dorsal da internet. Define como os dados são endereçados e entregues de forma confiável.
+                    </li>
+                    <li>
+                        <i class="fas fa-globe icon-list"></i>
+                        <strong>HTTP/HTTPS:</strong> Regras para a comunicação entre navegadores e servidores web. O HTTPS inclui uma camada de criptografia para segurança.
+                    </li>
+                    <li>
+                        <i class="fas fa-link icon-list"></i>
+                        <strong>DNS:</strong> O "catálogo de endereços" da internet. Traduz nomes de domínio legíveis para humanos (como `google.com`) em endereços IP.
+                    </li>
+                </ul>
+            </div>
+        </section>
+        
+        <section id="seguranca">
+            <div class="container">
+                <h2><i class="fas fa-shield-alt icon-heading"></i> Segurança em Rede</h2>
+                <p>A proteção da rede é fundamental para a integridade dos dados e privacidade. As principais medidas incluem:</p>
+                <ul class="lista-seguranca">
+                    <li><i class="fas fa-firewall icon-list"></i> **Firewalls:** Barreiras que monitoram o tráfego e bloqueiam acessos suspeitos.</li>
+                    <li><i class="fas fa-lock icon-list"></i> **Criptografia:** O processo de codificar dados para que apenas o destinatário possa decifrá-los.</li>
+                    <li><i class="fas fa-user-lock icon-list"></i> **Autenticação:** O processo de verificar a identidade de um usuário antes de conceder acesso.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 NetWork. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
